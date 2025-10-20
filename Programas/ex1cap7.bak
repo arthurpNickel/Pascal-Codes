@@ -1,0 +1,14 @@
+program ex1cap7;
+var
+        n, cont : integer;
+        pg : longint;
+begin
+        read(n);
+        pg := 1; cont := 1;
+        while cont <= n do
+        begin
+                write(pg);
+                pg := pg*2;
+                cont := cont + 1;
+        end;
+end.

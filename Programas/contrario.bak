@@ -1,0 +1,27 @@
+program contrario;
+var
+        n, m: longint;
+
+function contrario (x, y : longint ): boolean;
+var
+        inv : integer;
+begin
+        inv := 0;
+        while x <> 0 do
+        begin
+                inv := x mod 10 + inv*10;
+                x := x div 10;
+        end;
+        if inv = y then
+                contrario := true
+        else
+                contrario := false;
+end;
+
+begin
+        read(n, m);
+        if contrario (n,m) then
+                writeln(n,' eh contrario de ',m)
+        else
+                writeln(n,' nao eh contrario de ',m);
+end.
